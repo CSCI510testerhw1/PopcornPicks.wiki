@@ -1,5 +1,9 @@
 # Backend Code: Files and Function Descriptions
 ## [app.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/app.py)
+### landing_page()
+Renders the Landing page.
+### search_page()
+Renders the Search page.
 ### login_user()
 Generates a JWT token valid for one hour for a user based off the username and password sent via the front-end.
 ### create_user()
@@ -8,10 +12,6 @@ Retrieves username and password from data request and stores them in the User ob
 Intercepts the request and extracts, decodes, and returns the decoded user ID token.
 ### test_decoding()
 Returns the userID in a JSON format for testing.
-### landing_page()
-Renders the Landing page.
-### search_page()
-Renders the Search page.
 ### get_watchlist()
 Retrieves and returns the Watchlist table for the current user.
 ### add_to_watchlist()
