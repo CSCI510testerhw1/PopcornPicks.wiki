@@ -46,6 +46,7 @@ Utility function to send movie recommendations to user over email\
 Input : 
 - email of recipient_email titled "recipient_email".
 - Dictionary of movies grouped by watchlist category titled "categorized_data".\
+
 Output: Sends email for valid email, otherwise raises exception in the server logs
 ## [search.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/search.py)
 ### starts_with(word)
@@ -65,6 +66,7 @@ Output: A list of all titles that start with "word"
 ### results_top_ten(word)
 Function to get top 10 results \
 Input : A word/initial character(s) titled "word"\
+
 Output : A list of ten titles that start with "word"
 ## [item_based.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/prediction_scripts/item_based.py)
 ### recommend_for_new_user(user_rating)
