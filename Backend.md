@@ -43,14 +43,14 @@ Input: Data frame of movies.csv titled movie_genre_df\
 Output: Dictionary of movies-genres mapping
 ### send_email_to_user(recipient_email, categorized_data)
 Utility function to send movie recommendations to user over email
-Input : \
-- email of recipient_email titled "recipient_email".\
-- Dictionary of movies grouped by watchlist category titled "categorized_data".\
+Input : 
+- email of recipient_email titled "recipient_email".
+- Dictionary of movies grouped by watchlist category titled "categorized_data".
 Output: Sends email for valid email, otherwise raises exception in the server logs
 ## [search.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/search.py)
 ### starts_with(word)
-Function to check movie prefix
-Input : Initial prefix titled "word"
+Function to check movie prefix\
+Input : Initial prefix titled "word"\
 Output : List of movies beginning with that prefix
 ### anywhere(word, visited_words)
 Function to check visited words
@@ -59,17 +59,17 @@ Input :
 - Visited words titled "visited_words";
 Output : List of words that have not been visited
 ### results(word)
-Function to assist with rendering the results
-Input: Word to check titled "word"
+Function to assist with rendering the results\
+Input: Word to check titled "word"\
 Output: A list of all titles that start with "word"
-results_top_ten(word)
-Function to get top 10 results 
-Input : A word/initial character(s) titled "word"
-Output : A list of ten titles that start with "word"
+### results_top_ten(word)
+Function to get top 10 results\ 
+Input : A word/initial character(s) titled "word"\
+Output : A list of ten titles that start with "word"\
 ## [item_based.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/prediction_scripts/item_based.py)
 ### recommend_for_new_user(user_rating)
-Generates a list of recommended movie titles for a new user based on their ratings using  Item-Item Collaborative Filtering (CF). This means that a user is recommended movies similar to ones they have previously enjoyed.
-Input: A list of dictionaries with the movie title and the user's rating titled "user_rating"
+Generates a list of recommended movie titles for a new user based on their ratings using  Item-Item Collaborative Filtering (CF). This means that a user is recommended movies similar to ones they have previously enjoyed.\
+Input: A list of dictionaries with the movie title and the user's rating titled "user_rating"\
 Output: A tuple of lists representing the title, genre, and imdb_id of the recommended movies.
 ## [user_models.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/models/user_models.py)
 ### Class User(db.Model)
