@@ -30,22 +30,22 @@ Handles user feedback submission and mails the results.
 Renders the success page.
 ## [utils.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/utils.py)
 ### create_colored_tags(genres)
-An utility function that creates colored, genre-specific tags.
-Input: A list of movie genres titled "genres"
+An utility function that creates colored, genre-specific tags.\
+Input: A list of movie genres titled "genres"\
 Output: A string of colored tags for those genres.
 ### beautify_feedback_data(data)
-An utility function to beautify the json containing recommended movies.
-Input: JSON containing recommended movies titled "data"
+An utility function to beautify the json containing recommended movies.\
+Input: JSON containing recommended movies titled "data"\
 Output: Beautified data dictionary containing movies grouped by watchlist category
 ### create_movie_genres(movie_genre_df)
-Utility function for creating a dictionary for movie-genres mapping
-Input: Data frame of movies.csv titled movie_genre_df
+Utility function for creating a dictionary for movie-genres mapping\
+Input: Data frame of movies.csv titled movie_genre_df\
 Output: Dictionary of movies-genres mapping
 ### send_email_to_user(recipient_email, categorized_data)
 Utility function to send movie recommendations to user over email
-Input : 
-- email of recipient_email titled "recipient_email". 
-- Dictionary of movies grouped by watchlist category titled "categorized_data".
+Input : \
+- email of recipient_email titled "recipient_email".\
+- Dictionary of movies grouped by watchlist category titled "categorized_data".\
 Output: Sends email for valid email, otherwise raises exception in the server logs
 ## [search.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/src/recommenderapp/search.py)
 ### starts_with(word)
