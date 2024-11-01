@@ -1,1 +1,1 @@
-# Front End Code
+# The key files and functions for the Frontend code
