@@ -56,7 +56,7 @@ Output : List of movies beginning with that prefix
 Function to check visited words
 Input : 
 - Word to check titled "word" 
-- Visited words titled "visited_words";
+- Visited words titled "visited_words";\
 Output : List of words that have not been visited
 ### results(word)
 Function to assist with rendering the results\
