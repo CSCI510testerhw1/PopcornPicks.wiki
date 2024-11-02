@@ -12,7 +12,7 @@ Here test cases are written to check the functionality of all the REST APIs. The
 
 ## Running tests manually
 Navigate to the tests folder and execute the following commands
-$pytest test_restAPI.py
+$pytest test_restAPI.py\n
 $pytest test_predict.py
 $pytest test_search.py
 $pytest test_utils.py
