@@ -8,5 +8,4 @@ For example, for keyword "love" the top-10 searches that PopcornPicks returns co
 ## [test_util.py](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/test/test_util.py)
 Here test cases are written to check the functionality of the email notifier feature, i.e., for every function corresponding to the feature - test_beautify_feedback_data(), test_create_colored_tags(), test_create_movie_genres() and test_send_email_to_user()
 ## [test_restAPI](https://github.com/CSCI510testerhw1/PopcornPicks/blob/master/test/test_restAPI.py)
-Here test cases
-# Black-Box Tests
+Here test cases are written to check the functionality of all the REST APIs. These are the new APIs which include login_user(), create_user(), get_watchlist(), add_to_watchlist() and delete_from_watchlist() 
